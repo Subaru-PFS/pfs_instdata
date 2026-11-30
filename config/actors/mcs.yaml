@@ -30,9 +30,7 @@ mcs:
     threshFact: 4
     threshMode: full
     threshSigma: 4
-    aperture: 8
-    innerAnn: 20
-    outerAnn: 24
+    aperture: 10
 
   pfiTransform:
     matchRadiusOuterRing: 8.0
