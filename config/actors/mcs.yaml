@@ -21,6 +21,7 @@ mcs:
     boxFind: 14
     centSigma: 25
     findSigma: 25
+    findSigmaBckSub: 20
     fwhmx: 4
     fwhmy: 9
     matchRad: 20
