@@ -3,6 +3,12 @@ fps:
     interface: actors-ics
   opdb:
     host: db-ics
+  homeReference:
+    # At a full moveToHome, ask mcs to identify the frame by reference (needs an mcsActor with
+    # expose ... homeReference).
+    enabled: true
+    # Warn when the latest validated home reference is older.
+    maxAgeDays: 7.0
   convergence:
     # [mm] a cobra further than this from its target is FiberStatus.NOTCONVERGED.
     # Floored at 5 * the requested tolerance.
