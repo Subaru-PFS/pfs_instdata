@@ -18,7 +18,7 @@ sps:
       exposureMargin: 5 # slack added to each exposure, covering the gap until the next one is commanded.
 
   S:
-    spsModules: [ sm1, sm2, sm3, sm4 ]
+    spsModules: [ sm2, sm3, sm4 ]
 
     sm1:
       bcu: sci
