@@ -9,6 +9,22 @@ fps:
     enabled: true
     # Warn when the latest validated home reference is older.
     maxAgeDays: 7.0
+  plateTransform:
+    # moveToPfsDesign fits the plate transform of the convergence (transform2, home reference
+    # frame -> the convergence's frames: 2nd order, clamped at the hull of the kept anchors) on
+    # the anchors' median positions over its frames, and records it in plate_transform; with
+    # apply, the positions measured of the cobras going to a black dot are moved into the frame
+    # of the model's centres by it.
+    record: true
+    apply: false
+    # Cobras that never move; critical: the anchors covering the edge, whose loss is checked.
+    anchors: [47, 173, 193, 344, 347, 361, 443, 493, 571, 738, 754, 843, 1150, 1208, 1210, 1303,
+              1460, 1494, 1520, 1539, 1580, 1637, 1825, 1882, 1903, 2053, 2380]
+    critical: [2380, 738, 47]
+    # [mm] the cuts and bounds of the fit (ics.cobraCharmer.plateTransform.fitTransform2).
+    affineCut: 0.08
+    cut: 0.08
+    capMm: 0.2
   convergence:
     # [mm] a cobra further than this from its target is FiberStatus.NOTCONVERGED.
     # Floored at 5 * the requested tolerance.
