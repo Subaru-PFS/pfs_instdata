@@ -68,6 +68,17 @@ iic:
     nValidationRuns: 2
     nRetries: 1
 
+  # Clip level of the MCS reads: see ics_iicActor iic measureClipLevel and ics_mcsActor docs/clipLevel.md.
+  # nExposures frames at each level, the fiducial LEDs (peb led duty cycle, %) and the bia (power, %)
+  # ramped together, dimmest level first: both must rise at every level, and the two brightest levels must
+  # clip most pixels of the spots, in every read that holds light. 0.8 s frames hold two reads, which the
+  # measurement needs.
+  measureClipLevel:
+    exptime: 0.8
+    nExposures: 2
+    ledDutyCycle: [1, 3, 6, 10]
+    biaPower: [10, 25, 50, 100]
+
   dotCrossing: &dotCrossing
     exptime: *mcsExptime
     count: 40
