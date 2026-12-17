@@ -39,8 +39,8 @@ mcs:
     nMatchMinOuterRing: 0.7
     nMatchMinAll: 0.7
 
-  # A cobraHome frame (expose ... homeReference) is identified by the FIBER_REFERENCE of the calibration
-  # XML mapped onto its spots, and becomes the home reference when it passes the checks.
+  # A frame made the home reference (homeReference refresh frameId=) is identified by the FIBER_REFERENCE of the
+  # calibration XML mapped onto its spots, and is applied when it passes the checks.
   homeReference:
     matchRadius: 0.15       # [mm] a mapped reference takes its spot within this
     maxResidual: 0.06       # [mm] working cobras farther than this from their mapped reference leave the fit
@@ -49,4 +49,3 @@ mcs:
     maxClipped: 50          #         working cobras left out of the fit,
     maxRmsUm: 30.0          #         rms of the fit [um]
     parkedRadius: 0.3       # [mm] a spot this close to a parked cobra's position is that cobra's
-    maxAgeDays: 7.0         # warn when the reference is older
