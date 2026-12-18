@@ -49,6 +49,9 @@ iic:
     noTweak: True
     shortExpOff: True
     skipFiducialInterferenceCheck: True
+    # iic fastRoach landingTrace: the quartz taken at the landing depth, before the push.
+    landingTrace:
+      exptime: 20 # halogen, every camera
 
   # Blind-move calibration on black dots turned into view of MCS, measured at fps' operating
   # point: see ics_iicActor BlindMoveCalibration.  fps calibrateBlindMove
